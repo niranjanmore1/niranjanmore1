@@ -31,7 +31,6 @@ I bridge the gap between **bare-metal High-Performance Computing infrastructure*
 | :--- | :--- | :--- |
 | **[GreenGuard-HPC / NEXUS-HPC](https://github.com/niranjanmore1)** | HPC & AIOps | Multi-node Linux cluster orchestration with **Slurm & OpenMPI**, real-time observability via **Prometheus & Grafana**, automated cloud archival to **AWS S3**, and **LightGBM** job-failure prediction trained on parallel workload traces. |
 | **[Resume.ai](https://github.com/niranjanmore1/Resume.ai)** | Full-Stack AI | Automated resume generation and optimization engine built with **Python, Flask, React**, and CI/CD pipelines via **GitHub Actions, Vercel & Render**. |
-| **[AgriPredict](https://github.com/niranjanmore1)** | Predictive ML | Time-series agricultural market forecasting platform combining **ARIMA & XGBoost** with a **FastAPI** backend, **React 18**, and **Supabase**. |
 | **[JAVA-HADOOP](https://github.com/niranjanmore1/JAVA-HADOOP)** | Distributed Systems | Custom **MapReduce** implementations and distributed storage workflows engineered on **Apache Hadoop & HDFS**. |
 
 ---
