@@ -103,5 +103,5 @@ I bridge the gap between **bare-metal High-Performance Computing infrastructure*
 ---
 
 <div align="center">
-  <sub>Open to opportunities in <b>HPC System Administration</b>, <b>ML Infrastructure / MLOps</b>, and <b>Cloud / DevOps Engineering</b> • 📫 <a href="mailto:niranjansubhashmore@gmail.com">niranjansubhashmore@gmail.com</a></sub>
+  <sub>Open to opportunities in <b>HPC System Administration</b>, <b>ML Infrastructure / MLOps</b>, and <b>Cloud / DevOps Engineering</b> • 📫 <a href="mailto:niranjanmore748@gmail.com">niranjansubhashmore@gmail.com</a></sub>
 </div>
