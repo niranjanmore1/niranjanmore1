@@ -29,7 +29,7 @@ I bridge the gap between **bare-metal High-Performance Computing infrastructure*
 
 | Project | Domain | Architecture & Core Stack |
 | :--- | :--- | :--- |
-| **[GreenGuard-HPC / NEXUS-HPC](https://github.com/niranjanmore1)** | HPC & AIOps | Multi-node Linux cluster orchestration with **Slurm & OpenMPI**, real-time observability via **Prometheus & Grafana**, automated cloud archival to **AWS S3**, and **LightGBM** job-failure prediction trained on parallel workload traces. |
+| **[GreenGuard-HPC](https://github.com/niranjanmore1)** | HPC & AIOps | Multi-node Linux cluster orchestration with **Slurm & OpenMPI**, real-time observability via **Prometheus & Grafana**, automated cloud archival to **AWS S3**, and **LightGBM** job-failure prediction trained on parallel workload traces. |
 | **[Resume.ai](https://github.com/niranjanmore1/Resume.ai)** | Full-Stack AI | Automated resume generation and optimization engine built with **Python, Flask, React**, and CI/CD pipelines via **GitHub Actions, Vercel & Render**. |
 | **[JAVA-HADOOP](https://github.com/niranjanmore1/JAVA-HADOOP)** | Distributed Systems | Custom **MapReduce** implementations and distributed storage workflows engineered on **Apache Hadoop & HDFS**. |
 
