@@ -6,7 +6,7 @@
 *Architecting resilient Linux clusters, automated cloud infrastructure, and predictive intelligence for distributed workloads.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niranjansmore)
-[![Resume](https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/15H_W9lMfsxl1hlKnCqxnfen3InQwHqQo/edit?usp=sharing&ouid=109222504846991176393&rtpof=true&sd=true)
+[![Resume](https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge&logo=googledocs&logoColor=white)](https://drive.google.com/drive/home)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:niranjanmore748@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=niranjanmore1&style=for-the-badge&color=0e75b6)
 
