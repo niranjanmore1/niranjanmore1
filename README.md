@@ -1,45 +1,86 @@
 
-<!-- ===================== ANIMATED HEADER ===================== -->
+<!-- ================= CYBER TERMINAL HEADER ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0e7490,100:06b6d4&height=220&section=header&text=NIRANJAN%20SUBHASH%20MORE&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=HPC%20%7C%20Cybersecurity%20%7C%20AI%20%7C%20Cloud&descAlignY=60&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B00,100:008F11&height=230&section=header&text=NIRANJAN%20SUBHASH%20MORE&fontSize=38&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=HPC%20%7C%20CYBERSECURITY%20%7C%20AI%20%7C%20DEVSECOPS&descAlignY=60&descSize=17"/>
 
-<a href="https://github.com/niranjanmore1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=High+Performance+Computing+System+Administrator;AI+%26+Machine+Learning+Engineer;Cybersecurity+%26+Network+Security+Enthusiast;Cloud+Infrastructure+%26+DevOps;Building+Secure+Intelligent+Distributed+Systems" alt="Typing SVG"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=%3E+Initializing+System...;%3E+Establishing+Secure+Connection...;%3E+Access+Granted;%3E+HPC+System+Administrator;%3E+Cybersecurity+%26+Network+Security;%3E+AI+%26+Machine+Learning+Engineer;%3E+Cloud+%7C+DevOps+%7C+DevSecOps" alt="Terminal Animation"/>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niranjansmore)
-[![Resume](https://img.shields.io/badge/Download_Resume-00C853?style=for-the-badge&logo=googledocs&logoColor=white)](https://drive.google.com/file/d/12EPM7EjejLfr-jB0t1RDD4Xiqp-qKZ48/view?usp=sharing)
-[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:niranjanmore748@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niranjanmore1)
+![System](https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=for-the-badge&labelColor=000000&logo=linux&logoColor=00FF41)
+![Connection](https://img.shields.io/badge/CONNECTION-SECURE-00FF41?style=for-the-badge&labelColor=000000&logo=hackthebox&logoColor=00FF41)
+![Access](https://img.shields.io/badge/ACCESS-GRANTED-00FF41?style=for-the-badge&labelColor=000000)
 
-![Profile Views](https://komarev.com/ghpvc/?username=niranjanmore1&style=for-the-badge&color=0891b2)
-![Followers](https://img.shields.io/github/followers/niranjanmore1?style=for-the-badge&color=0891b2&logo=github)
-![Stars](https://img.shields.io/github/stars/niranjanmore1?style=for-the-badge&color=FFD700&logo=github)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/niranjansmore)
+[![Resume](https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=googledocs&logoColor=00FF41)](https://drive.google.com/file/d/12EPM7EjejLfr-jB0t1RDD4Xiqp-qKZ48/view?usp=sharing)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:niranjanmore748@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/niranjanmore1)
+
+![Profile Views](https://komarev.com/ghpvc/?username=niranjanmore1&style=for-the-badge&color=008F11)
+![Followers](https://img.shields.io/github/followers/niranjanmore1?style=for-the-badge&color=008F11&labelColor=000000&logo=github)
+![Stars](https://img.shields.io/github/stars/niranjanmore1?style=for-the-badge&color=008F11&labelColor=000000&logo=github)
 
 </div>
 
-<!-- ===================== NAVIGATION ===================== -->
+<!-- ================= NAVIGATION ================= -->
 
 <div align="center">
 
-[About Me](#-about-me) •
-[Cybersecurity](#-cybersecurity--network-security) •
-[Tech Stack](#-technical-arsenal) •
-[Projects](#-featured-projects) •
+`[ TERMINAL NAVIGATION ]`
+
+[Identity](#-system-identity) •
+[About](#-about-me) •
+[Security](#-cybersecurity-arsenal) •
+[Infrastructure](#-technical-arsenal) •
+[Projects](#-active-operations) •
 [Experience](#-professional-experience) •
-[Analytics](#-github-analytics)
+[Telemetry](#-system-telemetry)
 
 </div>
 
 ---
 
+## 💀 System Identity
+
+```console
+┌──(niranjan㉿hpc-security)-[~]
+└─$ whoami
+
+NIRANJAN SUBHASH MORE
+
+┌──(niranjan㉿hpc-security)-[~]
+└─$ cat /etc/profile
+
+[+] EDUCATION    : B.Tech AI & Data Science
+[+] INSTITUTE    : C-DAC ACTS, Pune
+[+] PROGRAMME    : PGCP-HPCSA
+[+] DOMAIN       : High Performance Computing
+[+] SECURITY     : Cybersecurity & Network Security
+[+] CLOUD        : AWS | OCI | DevOps
+[+] INTELLIGENCE : AI | ML | AIOps
+[+] PROJECT      : GreenGuard-HPC / NEXUS-HPC
+[+] STATUS       : ONLINE
+
+┌──(niranjan㉿hpc-security)-[~]
+└─$ systemctl status engineer
+
+● engineer.service
+  Loaded: loaded
+  Active: active (running)
+  Security: enabled
+  Learning: continuous
+  Innovation: unlimited
+```
+
+---
+
 ## 👨‍💻 About Me
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation"/>
+<img align="right" width="270" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation"/>
 
 I bridge the gap between **High-Performance Computing, Artificial Intelligence, Cybersecurity and Cloud Infrastructure**.
 
@@ -58,64 +99,32 @@ My focus is on architecting secure, scalable and fault-tolerant distributed syst
 
 ---
 
-## 🖥️ System Profile
-
-```yaml
-engineer:
-  name: Niranjan Subhash More
-  location: India
-  education:
-    - B.Tech AI & Data Science
-    - PGCP-HPCSA | C-DAC ACTS Pune
-
-  domains:
-    - High Performance Computing
-    - Cybersecurity
-    - Artificial Intelligence
-    - Machine Learning
-    - Cloud Computing
-    - DevOps Engineering
-    - Distributed Systems
-
-  current_project:
-    name: GreenGuard-HPC / NEXUS-HPC
-    objective: Intelligent HPC Infrastructure
-
-  mission:
-    - Build secure systems
-    - Automate infrastructure
-    - Optimize computational workloads
-    - Engineer resilient solutions
-```
-
----
-
-## 🛡️ Cybersecurity & Network Security
+## 🛡️ Cybersecurity Arsenal
 
 <div align="center">
 
-![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-0D1117?style=for-the-badge&logo=hackthebox&logoColor=00FF41)
-![Network Security](https://img.shields.io/badge/NETWORK_SECURITY-0D1117?style=for-the-badge&logo=cloudflare&logoColor=F38020)
-![Ethical Hacking](https://img.shields.io/badge/ETHICAL_HACKING-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00D9FF)
+![Security](https://img.shields.io/badge/CYBERSECURITY-000000?style=for-the-badge&logo=hackthebox&logoColor=00FF41)
+![Network](https://img.shields.io/badge/NETWORK_SECURITY-000000?style=for-the-badge&logo=cloudflare&logoColor=00FF41)
+![Hacking](https://img.shields.io/badge/ETHICAL_HACKING-000000?style=for-the-badge&logo=kalilinux&logoColor=00FF41)
+
+`[ SECURITY TOOLS & LEARNING ENVIRONMENT ]`
 
 </div>
-
-### 🔐 Security Tools & Learning Arsenal
 
 <details open>
 <summary><b>⚔️ Penetration Testing & Vulnerability Assessment</b></summary>
 
 <br/>
 
-[![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org/)
-[![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)](https://www.metasploit.com/)
-[![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/burp)
-[![Nmap](https://img.shields.io/badge/Nmap-00457C?style=for-the-badge&logoColor=white)](https://nmap.org/)
-[![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/)
-![Nikto](https://img.shields.io/badge/Nikto-CC0000?style=for-the-badge)
-![Nessus](https://img.shields.io/badge/Nessus-00A6D6?style=for-the-badge)
-![OpenVAS](https://img.shields.io/badge/OpenVAS-008000?style=for-the-badge)
-![SQLMap](https://img.shields.io/badge/SQLMap-E34F26?style=for-the-badge)
+[![Kali Linux](https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=00FF41)](https://www.kali.org/)
+[![Metasploit](https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=00FF41)](https://www.metasploit.com/)
+[![Burp Suite](https://img.shields.io/badge/Burp_Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=00FF41)](https://portswigger.net/burp)
+[![Nmap](https://img.shields.io/badge/Nmap-003B00?style=for-the-badge)](https://nmap.org/)
+[![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=00FF41)](https://owasp.org/)
+![Nikto](https://img.shields.io/badge/Nikto-003B00?style=for-the-badge)
+![Nessus](https://img.shields.io/badge/Nessus-003B00?style=for-the-badge)
+![OpenVAS](https://img.shields.io/badge/OpenVAS-003B00?style=for-the-badge)
+![SQLMap](https://img.shields.io/badge/SQLMap-003B00?style=for-the-badge)
 
 </details>
 
@@ -124,34 +133,34 @@ engineer:
 
 <br/>
 
-[![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)](https://www.wireshark.org/)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
-![pfSense](https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white)
-![Snort](https://img.shields.io/badge/Snort-E91E63?style=for-the-badge)
-![Suricata](https://img.shields.io/badge/Suricata-EF3B2D?style=for-the-badge)
-![TCPdump](https://img.shields.io/badge/TCPdump-333333?style=for-the-badge)
-![OpenVPN](https://img.shields.io/badge/OpenVPN-EA7E20?style=for-the-badge&logo=openvpn&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)
+[![Wireshark](https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=00FF41)](https://www.wireshark.org/)
+![Cisco](https://img.shields.io/badge/Cisco-000000?style=for-the-badge&logo=cisco&logoColor=00FF41)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-000000?style=for-the-badge&logo=cisco&logoColor=00FF41)
+![pfSense](https://img.shields.io/badge/pfSense-000000?style=for-the-badge&logo=pfsense&logoColor=00FF41)
+![Snort](https://img.shields.io/badge/Snort-003B00?style=for-the-badge)
+![Suricata](https://img.shields.io/badge/Suricata-003B00?style=for-the-badge)
+![TCPdump](https://img.shields.io/badge/TCPdump-003B00?style=for-the-badge)
+![OpenVPN](https://img.shields.io/badge/OpenVPN-000000?style=for-the-badge&logo=openvpn&logoColor=00FF41)
+![WireGuard](https://img.shields.io/badge/WireGuard-000000?style=for-the-badge&logo=wireguard&logoColor=00FF41)
 
 </details>
 
-<details>
+<details open>
 <summary><b>🔒 Linux Hardening & Access Control</b></summary>
 
 <br/>
 
-![SELinux](https://img.shields.io/badge/SELinux-CC0000?style=for-the-badge&logo=redhat&logoColor=white)
-![AppArmor](https://img.shields.io/badge/AppArmor-0D1117?style=for-the-badge)
-![FirewallD](https://img.shields.io/badge/FirewallD-F44336?style=for-the-badge)
-![IPTables](https://img.shields.io/badge/IPTables-333333?style=for-the-badge&logo=linux&logoColor=white)
-![UFW](https://img.shields.io/badge/UFW-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Fail2Ban](https://img.shields.io/badge/Fail2Ban-DC2626?style=for-the-badge)
-![OpenSSH](https://img.shields.io/badge/OpenSSH-333333?style=for-the-badge)
-![OpenSSL](https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl&logoColor=white)
-![LDAP](https://img.shields.io/badge/LDAP-00599C?style=for-the-badge)
-![Kerberos](https://img.shields.io/badge/Kerberos-800000?style=for-the-badge)
-![FreeIPA](https://img.shields.io/badge/FreeIPA-CC0000?style=for-the-badge)
+![SELinux](https://img.shields.io/badge/SELinux-000000?style=for-the-badge&logo=redhat&logoColor=00FF41)
+![AppArmor](https://img.shields.io/badge/AppArmor-003B00?style=for-the-badge)
+![FirewallD](https://img.shields.io/badge/FirewallD-003B00?style=for-the-badge)
+![IPTables](https://img.shields.io/badge/IPTables-000000?style=for-the-badge&logo=linux&logoColor=00FF41)
+![UFW](https://img.shields.io/badge/UFW-000000?style=for-the-badge&logo=ubuntu&logoColor=00FF41)
+![Fail2Ban](https://img.shields.io/badge/Fail2Ban-003B00?style=for-the-badge)
+![OpenSSH](https://img.shields.io/badge/OpenSSH-003B00?style=for-the-badge)
+![OpenSSL](https://img.shields.io/badge/OpenSSL-000000?style=for-the-badge&logo=openssl&logoColor=00FF41)
+![LDAP](https://img.shields.io/badge/LDAP-003B00?style=for-the-badge)
+![Kerberos](https://img.shields.io/badge/Kerberos-003B00?style=for-the-badge)
+![FreeIPA](https://img.shields.io/badge/FreeIPA-003B00?style=for-the-badge)
 
 </details>
 
@@ -160,16 +169,16 @@ engineer:
 
 <br/>
 
-![Wazuh](https://img.shields.io/badge/Wazuh-3C99D4?style=for-the-badge)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![Elastic](https://img.shields.io/badge/Elastic_Stack-005571?style=for-the-badge&logo=elastic&logoColor=white)
-![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
-![Vault](https://img.shields.io/badge/HashiCorp_Vault-000000?style=for-the-badge&logo=vault&logoColor=white)
-![AWS IAM](https://img.shields.io/badge/AWS_IAM-DD344C?style=for-the-badge)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Zero Trust](https://img.shields.io/badge/Zero_Trust-00C853?style=for-the-badge)
-![MITRE ATTACK](https://img.shields.io/badge/MITRE_ATT%26CK-DC2626?style=for-the-badge)
+![Wazuh](https://img.shields.io/badge/Wazuh-003B00?style=for-the-badge)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=00FF41)
+![Elastic](https://img.shields.io/badge/Elastic_Stack-000000?style=for-the-badge&logo=elastic&logoColor=00FF41)
+![Trivy](https://img.shields.io/badge/Trivy-000000?style=for-the-badge&logo=trivy&logoColor=00FF41)
+![SonarQube](https://img.shields.io/badge/SonarQube-000000?style=for-the-badge&logo=sonarqube&logoColor=00FF41)
+![Vault](https://img.shields.io/badge/HashiCorp_Vault-000000?style=for-the-badge&logo=vault&logoColor=00FF41)
+![AWS IAM](https://img.shields.io/badge/AWS_IAM-003B00?style=for-the-badge)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-000000?style=for-the-badge&logo=cloudflare&logoColor=00FF41)
+![Zero Trust](https://img.shields.io/badge/Zero_Trust-003B00?style=for-the-badge)
+![MITRE ATTACK](https://img.shields.io/badge/MITRE_ATT%26CK-003B00?style=for-the-badge)
 
 </details>
 
@@ -178,9 +187,9 @@ engineer:
 
 <br/>
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
-[![HackTheBox](https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
-[![PortSwigger](https://img.shields.io/badge/PortSwigger_Academy-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/web-security)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-000000?style=for-the-badge&logo=tryhackme&logoColor=00FF41)](https://tryhackme.com/)
+[![HackTheBox](https://img.shields.io/badge/Hack_The_Box-000000?style=for-the-badge&logo=hackthebox&logoColor=00FF41)](https://www.hackthebox.com/)
+[![PortSwigger](https://img.shields.io/badge/PortSwigger_Academy-000000?style=for-the-badge&logo=burpsuite&logoColor=00FF41)](https://portswigger.net/web-security)
 
 </details>
 
@@ -196,18 +205,18 @@ engineer:
 
 <br/><br/>
 
-![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white)
-![Slurm](https://img.shields.io/badge/Slurm-00599C?style=for-the-badge)
-![OpenMPI](https://img.shields.io/badge/OpenMPI-DC2626?style=for-the-badge)
-![OpenMP](https://img.shields.io/badge/OpenMP-00599C?style=for-the-badge)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![HDFS](https://img.shields.io/badge/HDFS-FCC624?style=for-the-badge)
-![NFS](https://img.shields.io/badge/NFS-0078D4?style=for-the-badge)
-![Lustre](https://img.shields.io/badge/Lustre-00599C?style=for-the-badge)
-![InfiniBand](https://img.shields.io/badge/InfiniBand-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![PXE](https://img.shields.io/badge/PXE_Boot-333333?style=for-the-badge)
-![Warewulf](https://img.shields.io/badge/Warewulf-0D1117?style=for-the-badge)
+![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-000000?style=for-the-badge&logo=rockylinux&logoColor=00FF41)
+![Slurm](https://img.shields.io/badge/Slurm-003B00?style=for-the-badge)
+![OpenMPI](https://img.shields.io/badge/OpenMPI-003B00?style=for-the-badge)
+![OpenMP](https://img.shields.io/badge/OpenMP-003B00?style=for-the-badge)
+![CUDA](https://img.shields.io/badge/CUDA-000000?style=for-the-badge&logo=nvidia&logoColor=00FF41)
+![Hadoop](https://img.shields.io/badge/Apache_Hadoop-000000?style=for-the-badge&logo=apachehadoop&logoColor=00FF41)
+![HDFS](https://img.shields.io/badge/HDFS-003B00?style=for-the-badge)
+![NFS](https://img.shields.io/badge/NFS-003B00?style=for-the-badge)
+![Lustre](https://img.shields.io/badge/Lustre-003B00?style=for-the-badge)
+![InfiniBand](https://img.shields.io/badge/InfiniBand-000000?style=for-the-badge&logo=nvidia&logoColor=00FF41)
+![PXE](https://img.shields.io/badge/PXE_Boot-003B00?style=for-the-badge)
+![Warewulf](https://img.shields.io/badge/Warewulf-003B00?style=for-the-badge)
 
 </div>
 
@@ -219,13 +228,13 @@ engineer:
 
 <br/><br/>
 
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
-![KVM](https://img.shields.io/badge/KVM-CC0000?style=for-the-badge)
-![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=for-the-badge&logo=openstack&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-000000?style=for-the-badge&logo=oracle&logoColor=00FF41)
+![AWS S3](https://img.shields.io/badge/AWS_S3-000000?style=for-the-badge&logo=amazons3&logoColor=00FF41)
+![Proxmox](https://img.shields.io/badge/Proxmox-000000?style=for-the-badge&logo=proxmox&logoColor=00FF41)
+![VMware](https://img.shields.io/badge/VMware-000000?style=for-the-badge&logo=vmware&logoColor=00FF41)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-000000?style=for-the-badge&logo=virtualbox&logoColor=00FF41)
+![KVM](https://img.shields.io/badge/KVM-003B00?style=for-the-badge)
+![OpenStack](https://img.shields.io/badge/OpenStack-000000?style=for-the-badge&logo=openstack&logoColor=00FF41)
 
 </div>
 
@@ -237,14 +246,14 @@ engineer:
 
 <br/><br/>
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-2EA44F?style=for-the-badge)
-![XGBoost](https://img.shields.io/badge/XGBoost-2980B9?style=for-the-badge)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=00FF41)
+![NumPy](https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=00FF41)
+![LightGBM](https://img.shields.io/badge/LightGBM-003B00?style=for-the-badge)
+![XGBoost](https://img.shields.io/badge/XGBoost-003B00?style=for-the-badge)
+![Keras](https://img.shields.io/badge/Keras-000000?style=for-the-badge&logo=keras&logoColor=00FF41)
+![Jupyter](https://img.shields.io/badge/Jupyter-000000?style=for-the-badge&logo=jupyter&logoColor=00FF41)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-000000?style=for-the-badge&logo=huggingface&logoColor=00FF41)
+![MLflow](https://img.shields.io/badge/MLflow-000000?style=for-the-badge&logo=mlflow&logoColor=00FF41)
 
 </div>
 
@@ -264,10 +273,10 @@ engineer:
 
 <br/><br/>
 
-![Oracle](https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
-![Ceph](https://img.shields.io/badge/Ceph-EF5C55?style=for-the-badge&logo=ceph&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle_DB-000000?style=for-the-badge&logo=oracle&logoColor=00FF41)
+![SQL Server](https://img.shields.io/badge/SQL_Server-003B00?style=for-the-badge)
+![Ceph](https://img.shields.io/badge/Ceph-000000?style=for-the-badge&logo=ceph&logoColor=00FF41)
+![MinIO](https://img.shields.io/badge/MinIO-000000?style=for-the-badge&logo=minio&logoColor=00FF41)
 
 </div>
 
@@ -279,11 +288,11 @@ engineer:
 
 <br/><br/>
 
-![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge)
-![Nagios](https://img.shields.io/badge/Nagios-333333?style=for-the-badge)
-![Node Exporter](https://img.shields.io/badge/Node_Exporter-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Loki](https://img.shields.io/badge/Grafana_Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Alertmanager](https://img.shields.io/badge/Alertmanager-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-003B00?style=for-the-badge)
+![Nagios](https://img.shields.io/badge/Nagios-003B00?style=for-the-badge)
+![Node Exporter](https://img.shields.io/badge/Node_Exporter-000000?style=for-the-badge&logo=prometheus&logoColor=00FF41)
+![Loki](https://img.shields.io/badge/Grafana_Loki-000000?style=for-the-badge&logo=grafana&logoColor=00FF41)
+![Alertmanager](https://img.shields.io/badge/Alertmanager-000000?style=for-the-badge&logo=prometheus&logoColor=00FF41)
 
 </div>
 
@@ -295,14 +304,26 @@ engineer:
 
 <br/><br/>
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-003B00?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-000000?style=for-the-badge&logo=tableau&logoColor=00FF41)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Active Operations
+
+```console
+┌──(niranjan㉿hpc-security)-[~/projects]
+└─$ ls -la
+
+[01] GreenGuard-HPC / NEXUS-HPC
+[02] Resume.ai
+[03] JAVA-HADOOP
+[04] Network & Security Engineering
+
+[+] Loading project database...
+```
 
 <table>
 <tr>
@@ -310,10 +331,10 @@ engineer:
 
 ### ⚡ GreenGuard-HPC / NEXUS-HPC
 
-![HPC](https://img.shields.io/badge/HPC-00D9FF?style=flat-square)
-![AIOps](https://img.shields.io/badge/AIOps-00C853?style=flat-square)
+![HPC](https://img.shields.io/badge/HPC-003B00?style=flat-square)
+![AIOps](https://img.shields.io/badge/AIOps-008F11?style=flat-square)
 
-AI-driven HPC infrastructure platform integrating:
+AI-driven HPC infrastructure platform.
 
 - Multi-node Linux clusters
 - Slurm workload management
@@ -323,15 +344,15 @@ AI-driven HPC infrastructure platform integrating:
 - Automated AWS S3 backups
 - Prometheus & Grafana dashboards
 
-[![Explore](https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github)](https://github.com/niranjanmore1)
+[![Explore](https://img.shields.io/badge/EXPLORE_PROJECT-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/niranjanmore1)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🤖 Resume.ai
 
-![AI](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=flat-square)
-![Full Stack](https://img.shields.io/badge/Full_Stack-00C853?style=flat-square)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-003B00?style=flat-square)
+![Full Stack](https://img.shields.io/badge/Full_Stack-008F11?style=flat-square)
 
 AI-powered resume generation and optimization platform.
 
@@ -341,7 +362,7 @@ AI-powered resume generation and optimization platform.
 - GitHub Actions CI/CD
 - Vercel & Render deployment
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/niranjanmore1/Resume.ai)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/niranjanmore1/Resume.ai)
 
 </td>
 </tr>
@@ -350,8 +371,8 @@ AI-powered resume generation and optimization platform.
 
 ### 🐘 JAVA-HADOOP
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
+![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=00FF41)
+![Hadoop](https://img.shields.io/badge/Hadoop-000000?style=flat-square&logo=apachehadoop&logoColor=00FF41)
 
 Distributed computing and big data processing.
 
@@ -360,17 +381,17 @@ Distributed computing and big data processing.
 - Java MapReduce
 - Parallel data processing
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/niranjanmore1/JAVA-HADOOP)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/niranjanmore1/JAVA-HADOOP)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🌐 Network & Security Engineering
 
-![Networking](https://img.shields.io/badge/Networking-049FD9?style=flat-square)
-![Security](https://img.shields.io/badge/Security-DC2626?style=flat-square)
+![Networking](https://img.shields.io/badge/Networking-003B00?style=flat-square)
+![Security](https://img.shields.io/badge/Security-008F11?style=flat-square)
 
-Technical exploration and laboratory work:
+Technical exploration and laboratory work.
 
 - Enterprise network architecture
 - Network segmentation & VLANs
@@ -379,7 +400,7 @@ Technical exploration and laboratory work:
 - Network traffic analysis
 - Secure infrastructure design
 
-[![Explore](https://img.shields.io/badge/Explore_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/niranjanmore1?tab=repositories)
+[![Explore](https://img.shields.io/badge/EXPLORE_REPOSITORIES-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/niranjanmore1?tab=repositories)
 
 </td>
 </tr>
@@ -402,47 +423,59 @@ Technical exploration and laboratory work:
 
 <div align="center">
 
-![CDAC](https://img.shields.io/badge/C--DAC-PGCP_HPCSA-00599C?style=for-the-badge)
-![BTech](https://img.shields.io/badge/B.Tech-AI_%26_Data_Science-00C853?style=for-the-badge)
-![Oracle](https://img.shields.io/badge/OCI-Data_Science_Professional-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Distinction](https://img.shields.io/badge/Academic-First_Class_with_Distinction-FFD700?style=for-the-badge&logoColor=black)
+![CDAC](https://img.shields.io/badge/C--DAC-PGCP_HPCSA-008F11?style=for-the-badge&labelColor=000000)
+![BTech](https://img.shields.io/badge/B.Tech-AI_%26_Data_Science-008F11?style=for-the-badge&labelColor=000000)
+![Oracle](https://img.shields.io/badge/OCI-Data_Science_Professional-008F11?style=for-the-badge&labelColor=000000&logo=oracle&logoColor=00FF41)
+![Distinction](https://img.shields.io/badge/Academic-First_Class_with_Distinction-008F11?style=for-the-badge&labelColor=000000)
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 System Telemetry
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=niranjanmore1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niranjanmore1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Retrieving+GitHub+Telemetry...;Analyzing+Repository+Statistics...;Monitoring+Contribution+Activity..." alt="Telemetry Animation"/>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=niranjanmore1&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF4500&currStreakLabel=00D9FF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=niranjanmore1&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=00FF41&icon_color=00FF41" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niranjanmore1&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=00FF41" alt="Top Languages"/>
+
+<br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=niranjanmore1&theme=chartreuse-dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-
----
-
----
-
-
----
-## 🟩 Contribution Calendar
+## 🟩 Contribution Matrix
 
 <div align="center">
 
-<img width="100%" src="https://ghchart.rshah.org/00D9FF/niranjanmore1" alt="GitHub Contribution Calendar"/>
+<a href="https://github.com/niranjanmore1">
+<img width="100%" src="https://ghchart.rshah.org/00FF41/niranjanmore1" alt="GitHub Contribution Calendar"/>
+</a>
 
 </div>
 
 ---
+
+## 🏆 Achievement Database
+
+<div align="center">
+
+![Followers](https://img.shields.io/github/followers/niranjanmore1?style=for-the-badge&logo=github&color=008F11&labelColor=000000&logoColor=00FF41)
+![Stars](https://img.shields.io/github/stars/niranjanmore1?style=for-the-badge&logo=github&color=008F11&labelColor=000000&logoColor=00FF41)
+
+<br/>
+
+[![Achievements](https://img.shields.io/badge/VIEW_GITHUB_ACHIEVEMENTS-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/niranjanmore1?tab=achievements)
+
+</div>
 
 ---
 
@@ -450,15 +483,15 @@ Technical exploration and laboratory work:
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=niranjanmore1&theme=tokyonight"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=niranjanmore1&theme=github_dark" alt="Profile Details"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=niranjanmore1&theme=tokyonight"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=niranjanmore1&theme=github_dark" alt="Repositories per Language"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=niranjanmore1&theme=tokyonight"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=niranjanmore1&theme=github_dark" alt="Most Committed Language"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=niranjanmore1&theme=tokyonight"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=niranjanmore1&theme=github_dark" alt="Statistics"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=niranjanmore1&theme=tokyonight&utcOffset=5.5"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=niranjanmore1&theme=github_dark&utcOffset=5.5" alt="Productive Time"/>
 
 </div>
 
@@ -469,16 +502,23 @@ Technical exploration and laboratory work:
 <div align="center">
 
 ```text
-╔══════════════════════════════════════════════════╗
-║                                                  ║
-║   COMPUTE  >  AUTOMATE  >  SECURE  >  OPTIMIZE   ║
-║                                                  ║
-║   Performance is engineered.                     ║
-║   Security is designed.                          ║
-║   Intelligence is integrated.                    ║
-║   Reliability is non-negotiable.                 ║
-║                                                  ║
-╚══════════════════════════════════════════════════╝
+╔════════════════════════════════════════════════════╗
+║                                                    ║
+║    ███████╗███████╗ ██████╗██╗   ██╗██████╗ ███████╗║
+║    ██╔════╝██╔════╝██╔════╝██║   ██║██╔══██╗██╔════╝║
+║    ███████╗█████╗  ██║     ██║   ██║██████╔╝█████╗  ║
+║    ╚════██║██╔══╝  ██║     ██║   ██║██╔══██╗██╔══╝  ║
+║    ███████║███████╗╚██████╗╚██████╔╝██║  ██║███████╗║
+║    ╚══════╝╚══════╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝║
+║                                                    ║
+║      COMPUTE > AUTOMATE > SECURE > OPTIMIZE        ║
+║                                                    ║
+║      Performance is engineered.                   ║
+║      Security is designed.                        ║
+║      Intelligence is integrated.                  ║
+║      Reliability is non-negotiable.               ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
 ```
 
 </div>
@@ -489,13 +529,13 @@ Technical exploration and laboratory work:
 
 <div align="center">
 
-### Open to Engineering & Research Opportunities
+### [ OPEN TO ENGINEERING & RESEARCH OPPORTUNITIES ]
 
-![HPC](https://img.shields.io/badge/HPC_System_Administration-00599C?style=for-the-badge)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-DC2626?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI_%26_ML_Engineering-7C3AED?style=for-the-badge)
-![DevOps](https://img.shields.io/badge/Cloud_%26_DevOps-2496ED?style=for-the-badge)
-![MLOps](https://img.shields.io/badge/MLOps-00C853?style=for-the-badge)
+![HPC](https://img.shields.io/badge/HPC_System_Administration-000000?style=for-the-badge&logo=linux&logoColor=00FF41)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=hackthebox&logoColor=00FF41)
+![AI](https://img.shields.io/badge/AI_%26_ML_Engineering-000000?style=for-the-badge&logo=tensorflow&logoColor=00FF41)
+![DevOps](https://img.shields.io/badge/Cloud_%26_DevOps-000000?style=for-the-badge&logo=docker&logoColor=00FF41)
+![MLOps](https://img.shields.io/badge/MLOps-000000?style=for-the-badge&logo=mlflow&logoColor=00FF41)
 
 <br/>
 
@@ -511,12 +551,38 @@ Technical exploration and laboratory work:
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<br/><br/>
+</div>
 
-**Building secure infrastructure. Engineering intelligent systems.**
+---
 
-![Status](https://img.shields.io/badge/SYSTEM_STATUS-ONLINE-00FF41?style=for-the-badge&logo=linux&logoColor=white)
+## 🔐 End of Transmission
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0e7490,100:06b6d4&height=120&section=footer" width="100%"/>
+<div align="center">
+
+```console
+┌──(niranjan㉿hpc-security)-[~]
+└─$ exit
+
+[+] Saving session...
+[+] Encrypting connection...
+[+] Closing active processes...
+[+] Session terminated successfully.
+
+Connection closed.
+
+Stay curious. Stay secure.
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=750&lines=Thanks+for+visiting+my+terminal...;Keep+Learning.+Keep+Building.+Keep+Securing.;Building+Secure+Infrastructure...;Engineering+Intelligent+Systems...;Connection+Terminated..." alt="Terminal Footer"/>
+
+<br/>
+
+![Status](https://img.shields.io/badge/STATUS-ONLINE-00FF41?style=for-the-badge&labelColor=000000)
+![Security](https://img.shields.io/badge/SECURITY-ENABLED-00FF41?style=for-the-badge&labelColor=000000)
+![Protocol](https://img.shields.io/badge/PROTOCOL-SSH-00FF41?style=for-the-badge&labelColor=000000)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B00,100:008F11&height=130&section=footer"/>
 
 </div>
+
+<!-- ================= END OF TRANSMISSION ================= -->
