@@ -427,25 +427,11 @@ Technical exploration and laboratory work:
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=niranjanmore1&theme=react-dark&hide_border=true&area=true)](https://github.com/niranjanmore1)
-
-</div>
 
 ---
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![GitHub Trophies](https://github-profile-trophy-fork-two.vercel.app/?username=niranjanmore1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4)](https://github.com/niranjanmore1)
-
-</div>
 
 ---
 ## 🟩 Contribution Calendar
