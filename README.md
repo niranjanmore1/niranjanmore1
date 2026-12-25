@@ -1,4 +1,7 @@
 <!-- ================= CYBER TERMINAL HEADER ================= -->
+<div align="center">
+  <img width="100%" src="./assets/profile-banner.svg" alt="Niranjan More Tactical Command Banner"/>
+</div>
 
 <div align="center">
 
