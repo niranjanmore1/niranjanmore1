@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="100%" height="300">
+  <defs>
+    
+    <radialGradient id="bgGlow" cx="22%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#0f3d23" stop-opacity="0.95" />
+      <stop offset="48%" stop-color="#06160d" stop-opacity="0.98" />
+      <stop offset="100%" stop-color="#020604" stop-opacity="1" />
+    </radialGradient>
+
+    
+    <linearGradient id="radarSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0" />
+      <stop offset="100%" stop-color="#00ff88" stop-opacity="0.42" />
+    </linearGradient>
+
+    
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00ff88" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#00ff88" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d8ffe8" />
+      <stop offset="45%" stop-color="#00ff88" />
+      <stop offset="100%" stop-color="#8cffbe" />
+    </linearGradient>
+
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="1.4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <pattern id="tacGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00ff88" stroke-opacity="0.065" stroke-width="0.9" />
+    </pattern>
+
+    
+    <g id="jet">
+      <path d="M 14 0 L 3 2.5 L -4 9 L -7 9 L -3 2.5 L -10 1.8 L -13 4.5 L -14.5 4.5 L -12.5 0 L -14.5 -4.5 L -13 -4.5 L -10 -1.8 L -3 -2.5 L -7 -9 L -4 -9 L 3 -2.5 Z" fill="#00ff88" />
+      <line x1="-14.5" y1="0" x2="-30" y2="0" stroke="#7dffbe" stroke-width="1.2" opacity="0.65" />
+    </g>
+
+    
+    <path id="traj1" d="M 30 245 Q 320 20 930 95" />
+    <path id="traj2" d="M 930 235 Q 480 45 25 125" />
+    <path id="traj3" d="M 110 285 Q 520 135 880 40" />
+  </defs>
+
+  
+  <polygon points="18,2 942,2 958,18 958,282 942,298 18,298 2,282 2,18" fill="url(#bgGlow)" />
+  <polygon points="18,2 942,2 958,18 958,282 942,298 18,298 2,282 2,18" fill="url(#tacGrid)" />
+  <polygon points="18,2 942,2 958,18 958,282 942,298 18,298 2,282 2,18" fill="none" stroke="#00ff88" stroke-opacity="0.4" stroke-width="1.5" />
+
+  
+  <g stroke="#00ff88" stroke-width="2.5" fill="none" filter="url(#softGlow)">
+    <path d="M 12 46 L 12 18 L 22 10 L 54 10" />
+    <path d="M 906 10 L 938 10 L 948 18 L 948 46" />
+    <path d="M 12 254 L 12 282 L 22 290 L 54 290" />
+    <path d="M 906 290 L 938 290 L 948 282 L 948 254" />
+  </g>
+
+  
+  <g font-family="JetBrains Mono, monospace" font-size="10" fill="#00ff88" opacity="0.22">
+    <text x="26" y="0">0101 1101 0010<animate attributeName="y" from="-20" to="320" dur="8.5s" repeatCount="indefinite" /></text>
+    <text x="310" y="0">1110 0100 1011<animate attributeName="y" from="-80" to="320" dur="12s" repeatCount="indefinite" /></text>
+    <text x="690" y="0">0011 1010 0110<animate attributeName="y" from="-40" to="320" dur="9.5s" repeatCount="indefinite" /></text>
+    <text x="835" y="0">1001 0101 1100<animate attributeName="y" from="-110" to="320" dur="11s" repeatCount="indefinite" /></text>
+  </g>
+
+  
+  <rect x="0" y="-42" width="960" height="42" fill="url(#scanBeam)">
+    <animate attributeName="y" from="-42" to="320" dur="5.2s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <g fill="none" stroke="#00ff88" stroke-opacity="0.25" stroke-dasharray="5 6" stroke-width="1">
+    <use href="#traj1" />
+    <use href="#traj2" />
+    <use href="#traj3" />
+  </g>
+
+  
+  <g transform="translate(172, 150)">
+    
+    <circle r="106" fill="none" stroke="#00ff88" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="2 7">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="42s" repeatCount="indefinite" />
+    </circle>
+    <circle r="94" fill="none" stroke="#00ff88" stroke-opacity="0.65" stroke-width="1.3" />
+    <circle r="64" fill="none" stroke="#00ff88" stroke-opacity="0.35" stroke-width="0.8" stroke-dasharray="3 3" />
+    <circle r="34" fill="none" stroke="#00ff88" stroke-opacity="0.3" stroke-width="0.8" />
+
+    
+    <g stroke="#00ff88" fill="none" opacity="0.45">
+      <ellipse rx="94" ry="26" stroke-width="0.75" />
+      <ellipse rx="94" ry="58" stroke-width="0.7" />
+      <ellipse rx="40" ry="94" stroke-width="0.8">
+        <animate attributeName="rx" values="94;38;0;38;94" dur="9s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse rx="72" ry="94" stroke-width="0.8">
+        <animate attributeName="rx" values="72;0;72;94;72" dur="9s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+
+    
+    <g stroke="#00ff88" stroke-opacity="0.45" stroke-width="0.8">
+      <line x1="-112" y1="0" x2="112" y2="0" />
+      <line x1="0" y1="-112" x2="0" y2="112" />
+    </g>
+
+    
+    <path d="M 0 0 L 94 0 A 94 94 0 0 0 66.5 -66.5 Z" fill="url(#radarSweep)">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.8s" repeatCount="indefinite" />
+    </path>
+
+    
+    <g filter="url(#glow)">
+      <circle cx="42" cy="-34" r="3.2" fill="#00ff88">
+        <animate attributeName="opacity" values="1;0.1;1" dur="1.9s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="-50" cy="28" r="2.8" fill="#d4ff39">
+        <animate attributeName="opacity" values="0.15;1;0.15" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="18" cy="56" r="2.5" fill="#00ff88">
+        <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    
+    <circle r="3.5" fill="#00ff88" filter="url(#glow)" />
+  </g>
+
+  
+  <g filter="url(#glow)">
+    <g transform="scale(0.85)">
+      <use href="#jet" />
+      <animateMotion dur="6.2s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#traj1" />
+      </animateMotion>
+    </g>
+    <g transform="scale(0.75)">
+      <use href="#jet" />
+      <animateMotion dur="7.8s" begin="1.8s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#traj2" />
+      </animateMotion>
+    </g>
+    <g transform="scale(0.68)">
+      <use href="#jet" />
+      <animateMotion dur="6.9s" begin="3.4s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#traj3" />
+      </animateMotion>
+    </g>
+  </g>
+
+  
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#7dffbe" letter-spacing="1.8">
+    <circle cx="48" cy="33" r="3.5" fill="#00ff88" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="60" y="37">UPLINK: ACTIVE</text>
+    <text x="912" y="37" text-anchor="end">SEC-ID: @NIRANJANMORE1  |  PUNE, IN</text>
+  </g>
+
+  
+  <g font-family="JetBrains Mono, Consolas, monospace" text-anchor="start">
+    <rect x="315" y="76" width="335" height="22" rx="3" fill="#00ff88" fill-opacity="0.1" stroke="#00ff88" stroke-opacity="0.35" stroke-width="0.8" />
+    <text x="326" y="91" font-size="11" fill="#d4ff39" letter-spacing="2.8" font-weight="700">CALLSIGN: NEERAZ  //  OPS COMMAND</text>
+
+    <text x="315" y="148" font-size="52" font-weight="900" letter-spacing="4.5" fill="url(#nameGrad)" filter="url(#glow)">NIRANJAN MORE</text>
+
+    
+    <line x1="315" y1="164" x2="905" y2="164" stroke="#00ff88" stroke-opacity="0.5" stroke-width="1.2" />
+    <rect x="315" y="162.5" width="90" height="3" fill="#d4ff39" filter="url(#softGlow)" />
+
+    <text x="315" y="192" font-size="13.5" font-weight="700" letter-spacing="1.6" fill="#c8ffe0">LINUX ADMIN  •  HPC / SLURM  •  CLOUD &amp; DEVOPS  •  CYBERSECURITY</text>
+    <text x="315" y="218" font-size="11.5" fill="#7dffbe" opacity="0.88" letter-spacing="0.8">MISSION: Resilient Infrastructure, AI Systems &amp; Threat Telemetry</text>
+  </g>
+
+  
+  <g transform="translate(315, 240)">
+    <polyline fill="none" stroke="#00ff88" stroke-opacity="0.7" stroke-width="1.4" filter="url(#softGlow)" points="0,10 25,10 35,3 45,17 55,10 95,10 105,6 115,14 125,10 175,10 185,2 195,18 205,10 260,10 270,5 280,15 290,10 360,10 370,1 380,19 390,10 470,10 480,6 490,14 500,10 585,10">
+      <animate attributeName="stroke-dasharray" values="10,40;400,20;10,40" dur="4s" repeatCount="indefinite" />
+    </polyline>
+  </g>
+
+  
+  <g font-family="JetBrains Mono, monospace" font-size="9.8" fill="#00ff88" opacity="0.7" letter-spacing="1.4">
+    <text x="46" y="274">LAT 18.5204° N  •  LON 73.8567° E</text>
+    <text x="912" y="274" text-anchor="end">STATUS: DEPLOYING  |  OPEN-SOURCE [AGPL-3.0]</text>
+  </g>
+</svg>
